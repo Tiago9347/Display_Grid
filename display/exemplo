@@ -1,0 +1,22 @@
+
+
+.container-grid {
+    display: grid;
+    /* Cria 3 colunas de larguras iguais (frações) */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px; 
+    background-color: #34495e;
+}
+
+.caixa-grid {
+    background-color: #9b59b6;
+    color: white;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.destaque-grid {
+    background-color: #8e44ad;
+    grid-column: span 2; /* Obriga este elemento a ocupar o espaço de duas colunas */

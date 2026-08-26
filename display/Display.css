@@ -1,0 +1,97 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-block {
+    display: block;
+}
+
+.container-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(3, 200px);
+    border: 3px solid #050504;
+   
+}
+
+#img1-grid2 {
+    grid-row: span 2;
+}
+
+#img7-grid2 {
+    grid-column: span 2;
+}
+
+
+
+#img1-grid3 {
+    grid-column: span 3;
+
+}
+
+#img2-grid3 {
+    grid-row: span 2;
+
+}
+
+#img3-grid3 {
+    grid-row: span 2;
+}
+
+#img4-grid3 {
+    grid-row: span 2;
+}
+
+
+
+
+
+#img2-grid4{
+    grid-column: span 2;
+}
+#img4-grid4{
+    grid-row: span 2;
+}
+
+
+
+
+
+#img2-grid5{
+    grid-row: span 3;
+}
+
+
+
+
+#img2-grid6{
+    grid-row: span 3;
+}
+#img3-grid6{
+    grid-row: span 3;
+}
+#img4-grid6{
+    grid-row: span 3;
+}
+
+
+
+
+
+
+img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1 {
+    text-align: center;
+}
+
+.numero {
+    border: 5px solid rgb(99, 222, 253);
+}
